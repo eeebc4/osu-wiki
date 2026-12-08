@@ -3,8 +3,10 @@ on:
   pull_request:
     branches:
       - master
+      - new
     types:
       - opened
+      - edited
 
 jobs:
   labeler:
