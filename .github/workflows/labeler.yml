@@ -5,12 +5,14 @@ on:
       - master
     types:
       - opened
+      - edited
 
 jobs:
   labeler:
     permissions:
       contents: read # reading changed files of pr
       pull-requests: write # adding labels
+      issues: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/labeler@634933edcd8ababfe52f92936142cc22ac488b1b # v6.0.1
+      - uses: actions/labeler@v7.0.0
