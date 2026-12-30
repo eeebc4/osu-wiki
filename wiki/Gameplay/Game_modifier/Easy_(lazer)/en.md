@@ -1,5 +1,5 @@
 ---
-stub: true # ok
+stub: true # o
 tags:
   - EZ
 ---
